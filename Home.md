@@ -1,3 +1,3 @@
 # Documentation
 
-- [Supported Languages](./supported-languages.md)
+- [Supported Languages](./Supported-Languages)
