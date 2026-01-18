@@ -1,3 +1,3 @@
 # Documentation
 
-- [Supported Languages](./Supported-Languages-and-Dialects)
+- [Supported Languages and Dialects](./Supported-Languages-and-Dialects)
